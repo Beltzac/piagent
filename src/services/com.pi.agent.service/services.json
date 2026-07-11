@@ -1,0 +1,25 @@
+{
+  "services": [
+    {
+      "name": "com.pi.agent.service",
+      "description": "Pi Agent background service - HTTP bridge to Luna bus",
+      "commands": [
+        {
+          "name": "start",
+          "description": "Start HTTP bridge",
+          "public": true
+        },
+        {
+          "name": "setup",
+          "description": "Create persistent activity",
+          "public": true
+        },
+        {
+          "name": "luna",
+          "description": "Proxy Luna bus call",
+          "public": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "com.pi.agent",
+  "version": "1.0.0",
+  "vendor": "Pi",
+  "type": "web",
+  "main": "index.html",
+  "title": "Pi Agent",
+  "icon": "icon.png"
+}
